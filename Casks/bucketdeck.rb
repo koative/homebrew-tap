@@ -1,6 +1,6 @@
 cask "bucketdeck" do
-  version "0.4.0"
-  sha256 "7194145d798b5485c7d1ccae2291eb3cdd0f15385264666eb49fe5a788ceccc3"
+  version "0.4.1"
+  sha256 "bdf610b24bcb2da222a6c40fd8a9442ec4151f75c001536329e16d88fe816cde"
 
   url "https://github.com/koative/bucketdeck/releases/download/v#{version}/Bucketdeck-macOS.dmg"
   name "Bucketdeck"
