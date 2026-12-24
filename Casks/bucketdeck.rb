@@ -1,6 +1,6 @@
 cask "bucketdeck" do
-  version "0.4.1"
-  sha256 "bdf610b24bcb2da222a6c40fd8a9442ec4151f75c001536329e16d88fe816cde"
+  version "0.4.2"
+  sha256 "f88d9e1d2a2c24f327525f452fb6beb6090c728670a49657583303c6798a78f6"
 
   url "https://github.com/koative/bucketdeck/releases/download/v#{version}/Bucketdeck-macOS.dmg"
   name "Bucketdeck"
@@ -12,6 +12,7 @@ cask "bucketdeck" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :tahoe
 
   app "Bucketdeck.app"
